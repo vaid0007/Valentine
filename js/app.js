@@ -7,7 +7,7 @@ const video = document.getElementById("bgVideo");
 let noClicks = 0;
 
 // WhatsApp
-const phone = "918920144124";
+const phone = "918700519156";
 const message = encodeURIComponent("Hey! I said YES 😘❤️");
 
 // Button size control

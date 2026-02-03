@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Allura&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+/* PAGE */
+section {
+    height: 100%;
+    width: 100%;
+    background-color: #FADADD;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* BACKGROUND HEART VIDEO */
+.video-background {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+}
+
+.video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.6s ease;
+}
+
+/* MAIN CARD */
+.container {
+    width: 33%;
+    background-color: #FADADD;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+}
+
+/* IMAGE + TEXT */
+.image-box {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.actual-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gif {
+    width: 65%;
+    height: auto;
+}
+
+.text-one {
+    padding: 14px;
+    text-align: center;
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.text-one p {
+    font-size: 1.4rem;
+}
+
+/* BUTTON CONTAINER — PERFECT CENTERING */
+.yes-no {
+    min-height: 130px;
+    padding: 20px;
+    display: flex;
+    align-items: center;        /* vertical centering */
+    justify-content: center;    /* horizontal centering */
+    gap: 30px;                  /* space between buttons */
+}
+
+/* BUTTONS */
+.yes, .no {
+    font-family: "Allura", cursive;
+    font-size: 7vh;
+    background-color: #FB607F;
+    border: none;
+    cursor: pointer;
+    padding: 12px 34px;
+    box-shadow: 4px 4px 10px black;
+
+    display: flex;              /* center text inside */
+    align-items: center;
+    justify-content: center;
+
+    white-space: nowrap;        /* keep "Message me" in one line */
+    transition: all 0.25s ease;
+}
+
+/* HOVER EFFECT */
+.yes:hover,
+.no:hover {
+    transform: scale(0.95);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+
+    .gif {
+        width: 80%;
+    }
+
+    .yes, .no {
+        font-size: 6vh;
+        padding: 10px 28px;
+    }
+}
